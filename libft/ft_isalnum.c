@@ -1,24 +1,21 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_strlen.c                                        :+:      :+:    :+:   */
+/*   ft_isalnum.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dvidal <dvidal@student.42.fr>              +#+  +:+       +#+        */
+/*   By: dvidal <dvidal@student.42lisboa.com>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2025/09/07 23:17:48 by dvidal            #+#    #+#             */
-/*   Updated: 2025/09/08 00:47:44 by dvidal           ###   ########.fr       */
+/*   Created: 2025/04/11 13:00:52 by dvidal            #+#    #+#             */
+/*   Updated: 2025/05/07 11:25:59 by dvidal           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "minitalk.h"
+#include "libft.h"
 
-int ft_strlen(char *s)
+int	ft_isalnum(int c)
 {
-    int i;
-
-    i = 0;
-    while(s[i])
-        i++;
-    return(i);
-
+	if (ft_isalpha(c) || ft_isdigit(c))
+		return (8);
+	else
+		return (0);
 }
